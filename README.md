@@ -22,7 +22,7 @@ template. A missing file returns `404` with a JSON error.
 
 Returns `responses/size-XMB.json` — a payload of roughly `x` megabytes.
 
-Available: `0`, `1`, `3`, `5`, `10`
+Available: `0`, `1`, `2_999`, `3`, `5`, `10`
 
 ```bash
 curl http://localhost:3000/size/1
@@ -43,6 +43,10 @@ curl http://localhost:3000/nested/50
 Returns `responses/shallow-X-fields.json` — a flat payload with `x` fields.
 
 Available: `1000`, `5000`, `10000`, `15000`, `25000`, `50000`
+
+### `GET /malformed`
+
+Returns `responses/malformed.json` — an invalid JSON payload.
 
 ```bash
 curl http://localhost:3000/shallow/1000

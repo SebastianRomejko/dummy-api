@@ -1,0 +1,12 @@
+{
+  "status": "ok",
+  "message": "this payload is intentionally invalid JSON",
+  "data": {
+    "id": 1,
+    "name": "broken",
+    "tags": ["demo", "test",],
+    "count": 42,
+  },
+  "trailing": ,
+  "unterminated": "missing closing quote
+
